@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>Good Morning App</title>
+
+    <!-- AngularJS Library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+    <!-- CSS Styling -->
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 150px;
+        }
+
+        h1 {
+            color: darkblue;
+            font-size: 40px;
+        }
+
+        p {
+            color: green;
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body ng-controller="myController">
+
+    <h1>{{ message }}</h1>
+    <p>Have a Nice Day!</p>
+
+    <script>
+        var app = angular.module("myApp", []);
+
+        app.controller("myController", function($scope) {
+            $scope.message = "Good Morning";
+        });
+    </script>
+
+</body>
+</html>
